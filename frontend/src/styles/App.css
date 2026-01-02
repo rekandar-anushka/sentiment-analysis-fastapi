@@ -1,0 +1,32 @@
+/* Make the app take full viewport height */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Flex layout for entire app */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* full viewport height */
+}
+
+/* Main content grows to fill space */
+.main-content {
+  flex: 1;
+  padding: 2rem 1rem;
+}
+.navbar {
+  min-height: 70px; /* ensures it’s tall enough */
+}
+
+/* Footer styling */
+footer {
+  background-color: #ffffff;
+  padding: 1rem 0;
+  border-top: 1px solid #dee2e6;
+  color: #6c757d;
+  text-align: center;
+  font-size: 0.9rem;
+}

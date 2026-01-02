@@ -1,0 +1,27 @@
+/* Ensure html and body take full height */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Flex container for the entire app */
+.main-app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+/* Main content grows to fill space */
+.main-content {
+  flex: 1;
+}
+
+/* Footer stays at the bottom */
+footer {
+  background-color: #ffffff;
+  padding: 1rem 0;
+  border-top: 1px solid #dee2e6;
+  color: #6c757d;
+  font-size: 0.9rem;
+}
